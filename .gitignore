@@ -1,0 +1,13 @@
+.DS_Store
+~$*
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.ipynb_checkpoints/
+
+# Files the scripts write when they run
+agriculture-ratio-analysis/r_dashboard/ratios.csv
+agriculture-ratio-analysis/r_dashboard/ratios.xlsx
+agriculture-ratio-analysis/r_dashboard/trend_summary.csv
+agriculture-ratio-analysis/python_check/inputs_k.csv
